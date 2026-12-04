@@ -9,7 +9,7 @@ from app.config import _load_env_file
 
 _load_env_file()
 
-API = os.getenv("API_BASE_URL", "http://127.0.0.1:8000")
+API = os.getenv("API_BASE_URL", os.getenv("API_URL", "http://127.0.0.1:8000")).rstrip("/")
 CLASS_HELP = {
     "Pneumonia": "A lung infection that may be assessed with chest imaging.",
     "Tuberculosis": "An infectious disease caused by bacteria that most often affects the lungs.",
