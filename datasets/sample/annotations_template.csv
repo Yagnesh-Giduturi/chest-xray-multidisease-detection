@@ -1,0 +1,2 @@
+image_path,patient_id,Pneumonia,Tuberculosis,Cardiomegaly,Pleural Effusion,Atelectasis,Lung Opacity,Edema,Consolidation,Pneumothorax,Normal
+images/example.png,patient_0001,1,0,,,,,,,0

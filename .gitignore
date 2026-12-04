@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+datasets/raw/
+datasets/processed/
+artifacts/checkpoints/*.pt
+artifacts/metrics/*.json
+artifacts/metrics/*.png
+artifacts/metrics/plots/
+artifacts/heatmaps/
+datasets/images/*
+!datasets/images/.gitkeep

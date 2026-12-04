@@ -1,0 +1,17 @@
+{
+  "csv": "datasets/canonical.csv",
+  "image_root": "datasets/images",
+  "classes": ["Pneumonia", "Pleural Effusion"],
+  "model": "densenet121",
+  "output": "artifacts/experiment_densenet121",
+  "epochs": 20,
+  "batch_size": 16,
+  "workers": 0,
+  "learning_rate": 0.0001,
+  "patience": 5,
+  "image_size": 224,
+  "pretrained": false,
+  "uncertain_policy": "mask",
+  "horizontal_flip": false,
+  "seed": 42
+}

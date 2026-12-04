@@ -1,0 +1,5 @@
+{
+  "Pneumonia": "source_pneumonia_column",
+  "Pleural Effusion": ["source_effusion_column", "source_pleural_fluid_column"],
+  "Normal": "source_normal_column"
+}
